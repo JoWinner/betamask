@@ -1,0 +1,3 @@
+417d1bd8cc57e6622ad4cbee2a23b3afb085d46b18390df235f79f6a17089d4e  BetaMask-0.1.0-Portable.zip
+7deb700013b524e1a4cd705ca788fd5c5ce76fc3ed5a1db24b1b9c12a75f7a6e  BetaMask-0.1.0-Setup.exe
+0ded5a24e0c29f8af2dd62fc685544e9f59059e041ac919448e1d5f51044fd54  BetaMask-0.1.0-Source.zip

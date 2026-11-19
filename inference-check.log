@@ -1,0 +1,10 @@
+libpng warning: iCCP: known incorrect sRGB profile
+Checking det_10g.onnx
+Checking w600k_r50.onnx
+Checking inswapper_128_fp16.onnx
+Loading face detector�
+libpng warning: iCCP: known incorrect sRGB profile
+Reading your selected face�
+Loading live face swap�
+inswapper-shape: [1, 3, 128, 128]
+{"provider": "CPU", "face_detected": true, "load_seconds": 21.53, "single_frame_seconds": 3.0, "process_rss_mb": 585, "frame_shape": [360, 640, 3], "note": "CPU smoke test on development machine, not a target-machine FPS benchmark."}

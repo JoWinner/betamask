@@ -1,0 +1,109 @@
+[
+  {
+    "file": "BetaMask-0.1.0-Portable.zip",
+    "sha256": "417d1bd8cc57e6622ad4cbee2a23b3afb085d46b18390df235f79f6a17089d4e",
+    "parts": [
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.01.part",
+        "sha256": "0937b0fd8bf8d89fc10d3329f0bc1226af2e5d9e869b67a430142cd1c44ab2e6",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.02.part",
+        "sha256": "9fcb701e7ac4101d91a99eed7c2dcf8f741ddaa6f10b0badae745cdb8f8a82a0",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.03.part",
+        "sha256": "134f1dbeba238e1e7a9cf3bcac0748187322ec431c1a935727a48900800b3a03",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.04.part",
+        "sha256": "dea24bf5fc9f5528c78a705a7b2116808799ea1d4756afbbfe94da5d5b624695",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.05.part",
+        "sha256": "245d08ce78daab8b929d237af0b6810ba61a85184bfe1c0acfba7dafa450f743",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.06.part",
+        "sha256": "a93949cda30ffed0779fe1c147b725036ce81d4abb8c02f54563fc2b73e81351",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.07.part",
+        "sha256": "80936352622a4772b0ff0213d8b1ec792f57addda3ac45355f46008873fb349e",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.08.part",
+        "sha256": "65aa7b9d17a64f6919e4db2e499db831952f03aef06cd0f539a3c10b14c02d6c",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.09.part",
+        "sha256": "37ccb6c750a24b2ee78656f6291ea8860de7cc224d5f100eb9ef88783dad832a",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Portable.zip.10.part",
+        "sha256": "d81deaf8b8b017bc29a6a8caaf7f859c5350fbeb10b996962e2cdc661d51ff5a",
+        "bytes": 6526379
+      }
+    ]
+  },
+  {
+    "file": "BetaMask-0.1.0-Setup.exe",
+    "sha256": "7deb700013b524e1a4cd705ca788fd5c5ce76fc3ed5a1db24b1b9c12a75f7a6e",
+    "parts": [
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.01.part",
+        "sha256": "b03f20402754bcf7b17062576e82b17e3749039e4514637b361be606e6a6fdb8",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.02.part",
+        "sha256": "832b7a2a18aa6e9886ab57b9181d0a4cd697993981ef74075bc6ff4b0ed2e891",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.03.part",
+        "sha256": "f73e22ab553dfecf4bfa0b275ef427e96cd8843b8e37bd41499a677287c81fa0",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.04.part",
+        "sha256": "39bc4137d1b30008d7a6754533bbacf9743ffbc7ce825c4da6b33a20abe349c4",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.05.part",
+        "sha256": "4335079191d74c63088be0e9a88563cff5f71a6fbd7b5718d5786d91323f230f",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.06.part",
+        "sha256": "aafb75ea9bac748f7be036df72efc117a86084388686715533986812491db940",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.07.part",
+        "sha256": "29c3e1811c6d90b9d7f3e728d566e6d06c318045fbda1b60ceccd7fa8418795b",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.08.part",
+        "sha256": "c5f36acdfe502add1864ef1adef741cf6d597ea4f48d179576c005aa8ebb365e",
+        "bytes": 16777216
+      },
+      {
+        "file": "BetaMask-0.1.0-Setup.exe.09.part",
+        "sha256": "29ffd1e5b57d746b2caa4f3b0c9614a75b2d6e53ae0cb20cf710a46af5b21193",
+        "bytes": 2319351
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "provider": "CPU",
+  "face_detected": true,
+  "load_seconds": 21.53,
+  "single_frame_seconds": 3.0,
+  "process_rss_mb": 585,
+  "frame_shape": [
+    360,
+    640,
+    3
+  ],
+  "note": "CPU smoke test on development machine, not a target-machine FPS benchmark."
+}
